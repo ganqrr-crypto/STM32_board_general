@@ -1,6 +1,6 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 STM32G431CBT6,1,TME,$8.21,$8.21,https://www.tme.eu/it/details/stm32g431cbt6/microcontrollori-st/stmicroelectronics/
-100nF capacitor,15,TME,$0.00,$0.00,https://www.tme.eu/it/details/0603b104k500ct/condensatori-mlcc-smd/walsin/
+100nF capacitor,1,TME,$0.59,$0.59,https://www.tme.eu/it/details/0603b104k500ct/condensatori-mlcc-smd/walsin/
 1uF capacitor,10,TME,$0.00,$0.00,https://www.tme.eu/it/details/0603b105k160ct/condensatori-mlcc-smd/walsin/
 10uF capacitor,5,TME,$0.00,$0.00,https://www.tme.eu/it/details/c0603c106m9pac/condensatori-mlcc-smd/kemet/c0603c106m9pactu/
 LED 603,2,TME,$0.00,$0.00,https://www.tme.eu/it/details/sm0603gcl/diodi-led-smd-colorati/bivar/
