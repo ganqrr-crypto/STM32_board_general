@@ -5319,16 +5319,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 114.3) (xy 73.66 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d0de41c-1548-4224-8f61-507fbcef4216")
-	)
-	(wire
-		(pts
 			(xy 219.71 110.49) (xy 227.33 110.49)
 		)
 		(stroke
@@ -5849,16 +5839,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 111.76) (xy 73.66 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5394e0c-a866-4108-9359-768ce4d768bb")
-	)
-	(wire
-		(pts
 			(xy 223.52 125.73) (xy 219.71 125.73)
 		)
 		(stroke
@@ -5947,7 +5927,7 @@
 		)
 		(uuid "07868d38-4bb4-4a1c-a218-5fafe436f5e4")
 	)
-	(label "D+"
+	(label "DP"
 		(at 173.99 96.52 180)
 		(effects
 			(font
@@ -6087,7 +6067,7 @@
 		)
 		(uuid "4d65c710-1142-4286-bdde-6a9781b04786")
 	)
-	(label "D-"
+	(label "DN"
 		(at 173.99 93.98 180)
 		(effects
 			(font
@@ -6208,12 +6188,12 @@
 		(uuid "6d577419-f940-4032-b894-f06c9e53c11f")
 	)
 	(label "D-"
-		(at 71.12 114.3 0)
+		(at 73.66 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "7a5a9fa9-16ab-4c91-b84b-714ee1dd3b87")
 	)
@@ -6337,13 +6317,13 @@
 		)
 		(uuid "9c5ba441-5f20-40da-821c-72029d46af6a")
 	)
-	(label "D-"
-		(at 87.63 114.3 0)
+	(label "DN"
+		(at 87.63 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a1d806f4-72e0-4c98-abf7-cca222c44c30")
 	)
@@ -6478,12 +6458,12 @@
 		(uuid "db6f8432-c8e6-4485-b43a-8df5a610a0b2")
 	)
 	(label "D+"
-		(at 71.12 111.76 0)
+		(at 73.66 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "df8fc9d5-0041-43d9-a436-cf889e24b4d3")
 	)
@@ -6507,13 +6487,13 @@
 		)
 		(uuid "e8a3ec4e-b208-4b47-b9f6-802bf7332241")
 	)
-	(label "D+"
-		(at 87.63 111.76 0)
+	(label "DP"
+		(at 87.63 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ee4ea378-e6b3-4538-b0e8-33e3f2f39c8a")
 	)
