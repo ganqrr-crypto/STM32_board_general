@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 7.5h | 3 |
+| Week 5 | Tier 1 | 4.5h | 3 |
 
 ## Contents
 
@@ -22,9 +22,9 @@
 
 ### 2026-11-07: I made some research on what MCU to use and found out that the STM32G431CBT was a cool and modern chip. So i went into ki cad and with the documentaition and looking at other projects i started making
 
-**2.5h**
+**1h** _(2.5h logged, adjusted by a reviewer)_
 
-I made some research on what MCU to use and found out that the STM32G431CBT was a cool and modern chip. So i went into ki cad and with the documentaition and looking at other projects i started making the schematics and they look fine for now.. they aren't complete ast they are missing the gpios wiring but i am going to use the internal oscillator here are some images:
+I made some research on what MCU to use and found out that the STM32G431CBT was a cool and modern chip. So i went into ki cad and with the documentaition and looking at other projects i started making the schematics and they look fine for now.. they aren't complete ast they are missing the gpios wiring but i am going to use the internal oscillator here are some images: 
 
 ![image](https://halflife.hackclub-assets.com/sessions/HeUpI1b79fx60z96XIA2h1FK5KC4iAKr/02b98dead56a055ffb8368a7014916626b7abcaedfc7b03475d29b0dc05e05c8.png)
 
@@ -34,13 +34,13 @@ I made some research on what MCU to use and found out that the STM32G431CBT was 
 
 ### 2026-11-07: i started routing the board and it took soooo much.. i started with the footprints and it was fine until here :
 
-**3h**
+**2h** _(3h logged, adjusted by a reviewer)_
 
-i started routing the board and it took soooo much.. i started with the footprints and it was fine until here :
+i started routing the board and it took soooo much.. i started with the footprints and it was fine until here : 
 
 ![image](https://halflife.hackclub-assets.com/sessions/HeUpI1b79fx60z96XIA2h1FK5KC4iAKr/14b73b2412fabe66a0d97b81f162b0905dfe0db7bf2802208c54943871dd1267.png)
 
-after this is started routing the board... here are some early routings :
+after this is started routing the board... here are some early routings : 
 
 ![Screenshot 2026-11-07 181639](https://halflife.hackclub-assets.com/sessions/HeUpI1b79fx60z96XIA2h1FK5KC4iAKr/906a535c9edb7c76d8ca40020a4798294789e7641319f3e1b573861a10d0bf0c.png)
 
@@ -56,7 +56,7 @@ and then i fixed alot of DRC errors.. i still need to fix 5 errors like
 
 ### 2026-11-08: Made the BOM and Github page and swapped chips cause i picked the wrong one.. i started by making the BOM while searching the parts but i just foun out that i had the wrong chip so i swapped it in the
 
-**2h**
+**1.5h** _(2h logged, adjusted by a reviewer)_
 
 Made the BOM and Github page and swapped chips cause i picked the wrong one.. i started by making the BOM while searching the parts but i just foun out that i had the wrong chip so i swapped it in the schematics and pcb editor and did some changes.. i finished the bom and github too
 
